@@ -1,0 +1,26 @@
+body{
+    margin : 0px;
+}
+main{
+    background-color: red;
+    padding:10px;
+    
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    min-height: 100vh;
+}
+.pokemon-list{
+    background-color: purple;
+    color : white;
+}
+
+.pokemon-detail{
+    background-color: yellow;
+}
+
+.pokemon{
+    display: flex;
+    border : solid 1px black;
+    justify-content: space-between;
+}
